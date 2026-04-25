@@ -1,0 +1,2 @@
+pyguitarpro==0.10.2
+attrs>=19.2

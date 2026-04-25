@@ -1,0 +1,9 @@
+[project]
+name = "GIPI"
+version = "0.1.0"
+description = "Guitar Pro to MIDI Converter"
+requires-python = ">=3.10"
+dependencies = [
+    "pyguitarpro==0.10.2",
+    "attrs>=19.2",
+]
