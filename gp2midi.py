@@ -26,6 +26,12 @@ def convert_file(file_path):
         
         print(f"Converting: {input_path.name} -> {output_path.name}")
         metadata = parse_gp_universal(input_path)
+        
+        print(f"Format: {metadata.version}")
+        print(f"Tracks: {len(metadata.tracks)}")
+        for i, t in enumerate(metadata.tracks):
+            print(f"  - [{i+1}] {t.name}: {len(t.notes)} notes")
+            
         build_midi_type1_skeleton(metadata, output_path)
         print(f"Successfully converted: {input_path.name}")
         return True
